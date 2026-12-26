@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/license-MIT-4C8BF5)](LICENSE) ![Version](https://img.shields.io/badge/version-v0.17.1-4C8BF5) ![Rust](https://img.shields.io/badge/Rust-2021-DEA584?logo=rust&logoColor=white) [![CI](https://github.com/AlexAgo83/cdx-tray/actions/workflows/ci.yml/badge.svg)](https://github.com/AlexAgo83/cdx-tray/actions/workflows/ci.yml)
 
 **Your AI coding quota, one glance away.** cdx-tray is the optional system tray companion of
-[CDX Manager](https://github.com/AlexAgo83/cdx-manager): one icon that says whether your Codex and
+[CDX](https://github.com/AlexAgo83/cdx-manager): one icon that says whether your Codex and
 Claude sessions still have capacity, and a native menu to see each session and open a terminal.
 
 It never talks to a provider. It reads the snapshot `cdx tray status --json` already produces, so
@@ -15,7 +15,7 @@ it shows exactly what `cdx status` knows, including how old each number is.
 
 ## Get started in a minute
 
-Install CDX Manager first, then let it fetch and verify the companion for your platform:
+Install CDX first, then let it fetch and verify the companion for your platform:
 
 ```bash
 npm install -g cdx-manager

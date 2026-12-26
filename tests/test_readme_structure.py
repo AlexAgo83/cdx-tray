@@ -1,4 +1,4 @@
-"""The README keeps the short shape shared with cdx-manager and logics-manager."""
+"""The README keeps the short shape shared with CDX and Logics."""
 import re
 import unittest
 from pathlib import Path
